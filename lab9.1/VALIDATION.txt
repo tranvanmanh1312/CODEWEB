@@ -1,0 +1,21 @@
+OK - user api.json kept as array
+OK - api.json has 30 dishes
+OK - dishes.js reads api.json
+OK - fallback local IDs implemented
+OK - selection saved in localStorage
+OK - lunch selection works by local IDs
+OK - order page restores selected dishes
+OK - order submit is local only
+OK - no API key validation
+OK - local order history implemented
+OK - orders edit local
+OK - orders delete local
+OK - no external orders URL
+OK - config.js syntax
+OK - dishes.js syntax
+OK - storage.js syntax
+OK - combo.js syntax
+OK - script.js syntax
+OK - order.js syntax
+OK - orders.js syntax
+OK - functional local selection restore
