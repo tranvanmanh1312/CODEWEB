@@ -1,4 +1,3 @@
-// Данные блюд загружаются только из локального файла api.json.
 const API_URL = "api.json";
 
 let dishes = [];

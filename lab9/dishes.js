@@ -1,5 +1,5 @@
 const DISHES_API_URL =
-    "https://edu.std-900.ist.mospolytech.ru/labs/api/dishes";
+    "api.json";
 
 let dishes = [];
 

@@ -1,7 +1,5 @@
-// Lab 7: ưu tiên API chính thức; chỉ dùng dữ liệu mẫu khi API không truy cập được.
-// Trên Netlify, /lab7/api/dishes được proxy qua netlify.toml.
-const API_URL = "https://edu.std-900.ist.mospolytech.ru/labs/api/dishes";
-const BACKUP_URL = "api.json";
+const API_URL = "api.json";
+
 
 let dishes = [];
 
